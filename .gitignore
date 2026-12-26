@@ -1,0 +1,25 @@
+@"
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment variables & secrets
+.env
+
+# Large model checkpoints & logs (optional)
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.log
+
+# VS Code & OS files
+.vscode/
+.DS_Store
+Thumbs.db
+"@ | Out-File -FilePath .gitignore -Encoding utf8
